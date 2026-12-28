@@ -680,7 +680,7 @@ function CheckoutPage() {
                       </p>
 
                       <p className="mt-1 text-sm text-muted-foreground">
-                        Account Name: UM Perfume
+                        Account Name: Hafiz Muhammad Junaid Arshad
                       </p>
                     </div>
 
