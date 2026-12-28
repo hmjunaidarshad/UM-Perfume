@@ -1,16 +1,64 @@
-import ambre from "@/assets/ambre-eternel.jpg";
+// Oud Royal
+import oudImage1 from "@/assets/oud-royal/image1.jpg";
+import oudImage2 from "@/assets/oud-royal/image1.jpg";
+import oudImage3 from "@/assets/oud-royal/image1.jpg";
+import oudImage4 from "@/assets/oud-royal/image1.jpg";
+
+// Noir Absolu
+import noirImage1 from "@/assets/noir-absolu/image1.jpg";
+import noirImage2 from "@/assets/noir-absolu/image1.jpg";
+import noirImage3 from "@/assets/noir-absolu/image1.jpg";
+import noirImage4 from "@/assets/noir-absolu/image1.jpg";
+
+// Rose Impériale
+import roseImage1 from "@/assets/rose-imperiale/image1.jpg";
+import roseImage2 from "@/assets/rose-imperiale/image1.jpg";
+import roseImage3 from "@/assets/rose-imperiale/image1.jpg";
+import roseImage4 from "@/assets/rose-imperiale/image1.jpg";
+
+// Ambre Éternel
+import ambreImage1 from "@/assets/ambre-eternel/image1.jpg";
+import ambreImage2 from "@/assets/ambre-eternel/image1.jpg";
+import ambreImage3 from "@/assets/ambre-eternel/image1.jpg";
+import ambreImage4 from "@/assets/ambre-eternel/image1.jpg";
+
+// Or Sultan
+import sultanImage1 from "@/assets/or-sultan/image1.jpg";
+import sultanImage2 from "@/assets/or-sultan/image1.jpg";
+import sultanImage3 from "@/assets/or-sultan/image1.jpg";
+import sultanImage4 from "@/assets/or-sultan/image1.jpg";
+
+// Velours Blanc
+import veloursImage1 from "@/assets/velours-blanc/image1.jpg";
+import veloursImage2 from "@/assets/velours-blanc/image1.jpg";
+import veloursImage3 from "@/assets/velours-blanc/image1.jpg";
+import veloursImage4 from "@/assets/velours-blanc/image1.jpg";
+
+// Cuir Sauvage
+import cuirImage1 from "@/assets/cuir-sauvage/image1.jpg";
+import cuirImage2 from "@/assets/cuir-sauvage/image1.jpg";
+import cuirImage3 from "@/assets/cuir-sauvage/image1.jpg";
+import cuirImage4 from "@/assets/cuir-sauvage/image1.jpg";
+
+// Santal Mystique
+import santalImage1 from "@/assets/santal-mystique/image1.jpg";
+import santalImage2 from "@/assets/santal-mystique/image1.jpg";
+import santalImage3 from "@/assets/santal-mystique/image1.jpg";
+import santalImage4 from "@/assets/santal-mystique/image1.jpg";
+// ========================================================
+// import ambre from "@/assets/ambre-eternel.jpg";
 import colLuxury from "@/assets/col-luxury.jpg";
 import colMen from "@/assets/col-men.jpg";
 import colOud from "@/assets/col-oud.jpg";
 import colUnisex from "@/assets/col-unisex.jpg";
 import colWomen from "@/assets/col-women.jpg";
-import cuir from "@/assets/cuir-sauvage.jpg";
-import noir from "@/assets/noir-absolu.jpg";
-import sultan from "@/assets/or-sultan.jpg";
-import oud from "@/assets/oud-royal.jpg";
-import rose from "@/assets/rose-imperiale.jpg";
-import santal from "@/assets/santal-mystique.jpg";
-import velours from "@/assets/velours-blanc.jpg";
+// import cuir from "@/assets/cuir-sauvage.jpg";
+// import noir from "@/assets/noir-absolu.jpg";
+// import sultan from "@/assets/or-sultan.jpg";
+// import oud from "@/assets/oud-royal.jpg";
+// import rose from "@/assets/rose-imperiale.jpg";
+// import santal from "@/assets/santal-mystique.jpg";
+// import velours from "@/assets/velours-blanc.jpg";
 
 import type { Collection, Product, Review } from "./types";
 
@@ -24,10 +72,11 @@ export const sampleProducts: Product[] = [
     concentration: "Extrait de Parfum",
     category: "oud",
     price: 285,
-    size: "75 ml",
+    size: "100 ml",
     rating: 4.9,
     reviewCount: 214,
-    image: oud,
+    image: oudImage1,
+    gallery: [oudImage1, oudImage2, oudImage3, oudImage4],
     tagline: "Aged agarwood, saffron and slow-burning incense.",
     description:
       "A regal composition built around aged agarwood. Saffron and black pepper open with a dry spark, giving way to Damask rose and incense before settling into a deep trail of oud, amber and smoked leather that lasts from dusk until morning.",
@@ -51,7 +100,8 @@ export const sampleProducts: Product[] = [
     size: "100 ml",
     rating: 4.8,
     reviewCount: 389,
-    image: noir,
+    image: noirImage1,
+    gallery: [noirImage1, noirImage2, noirImage3, noirImage4],
     tagline: "Black cardamom over vetiver and dark woods.",
     description:
       "Sharp, composed and unmistakably tailored. Black cardamom and grapefruit cut through the opening, lavender and geranium bring a cool aromatic heart, and a base of vetiver, cedar and tonka leaves a dark, polished signature.",
@@ -75,7 +125,8 @@ export const sampleProducts: Product[] = [
     size: "75 ml",
     rating: 4.9,
     reviewCount: 302,
-    image: rose,
+    image: roseImage1,
+    gallery: [roseImage1, roseImage2, roseImage3, roseImage4],
     tagline: "Velvet rose, lychee and a whisper of musk.",
     description:
       "A portrait of the rose in full bloom. Lychee and pink pepper lend a luminous opening, Turkish rose and peony unfold at the heart, and white musk with soft patchouli keeps the trail close to the skin, elegant and assured.",
@@ -98,7 +149,8 @@ export const sampleProducts: Product[] = [
     size: "100 ml",
     rating: 4.7,
     reviewCount: 176,
-    image: ambre,
+    image: ambreImage1,
+    gallery: [ambreImage1, ambreImage2, ambreImage3, ambreImage4],
     tagline: "Golden resin, vanilla and warm labdanum.",
     description:
       "Warmth captured in glass. Bergamot and cinnamon give way to labdanum and benzoin, glowing like resin in candlelight, before a base of Madagascar vanilla and sandalwood wraps the skin for hours.",
@@ -121,7 +173,8 @@ export const sampleProducts: Product[] = [
     size: "50 ml",
     rating: 5,
     reviewCount: 87,
-    image: sultan,
+    image: sultanImage1,
+    gallery: [sultanImage1, sultanImage2, sultanImage3, sultanImage4],
     tagline: "Our rarest extrait, poured in small batches.",
     description:
       "The crown of the house. Saffron and honeyed davana open onto Taif rose and orris butter, resting on a foundation of Cambodian oud, ambergris and vanilla absolute. Each bottle is numbered and presented in a lacquered coffret.",
@@ -145,7 +198,8 @@ export const sampleProducts: Product[] = [
     size: "75 ml",
     rating: 4.6,
     reviewCount: 143,
-    image: velours,
+    image: veloursImage1,
+    gallery: [veloursImage1, veloursImage2, veloursImage3, veloursImage4],
     tagline: "Jasmine petals on clean, powdery musk.",
     description:
       "Soft as white velvet. Pear and aldehydes sparkle at the top, jasmine and tuberose bloom in the heart, and a cloud of white musk and iris settles into a refined, second-skin finish.",
@@ -168,7 +222,8 @@ export const sampleProducts: Product[] = [
     size: "100 ml",
     rating: 4.7,
     reviewCount: 198,
-    image: cuir,
+    image: cuirImage1,
+    gallery: [cuirImage1, cuirImage2, cuirImage3, cuirImage4],
     tagline: "Supple leather, tobacco and smoked birch.",
     description:
       "Untamed yet impeccably finished. Juniper and nutmeg open with a dry crackle, tobacco leaf and suede form a rich heart, and smoked birch with amber leaves the impression of a well-worn leather jacket.",
@@ -191,7 +246,8 @@ export const sampleProducts: Product[] = [
     size: "100 ml",
     rating: 4.8,
     reviewCount: 231,
-    image: santal,
+    image: santalImage1,
+    gallery: [santalImage1, santalImage2, santalImage3, santalImage4],
     tagline: "Creamy sandalwood, fig and cardamom.",
     description:
       "Meditative and quietly magnetic. Green fig and cardamom brighten the opening, iris and papyrus add a dry, papery heart, and Australian sandalwood melts into the skin with a creamy, lingering calm.",

@@ -20,6 +20,7 @@ export interface Product {
   rating: number;
   reviewCount: number;
   image: string;
+  gallery: string[];
   tagline: string;
   description: string;
   notes: { top: string[]; heart: string[]; base: string[] };

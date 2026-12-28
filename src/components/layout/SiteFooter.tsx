@@ -93,18 +93,25 @@ export function SiteFooter() {
           <ul className="mt-6 space-y-4 text-sm text-muted-foreground">
             <li className="flex gap-3">
               <MapPin className="mt-0.5 size-4 shrink-0 text-gold" strokeWidth={1.5} />
-              <span>12 Rue de la Paix, 75002 Paris, France</span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=12+Rue+de+la+Paix,+75002+Paris,+France"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-colors hover:text-gold"
+              >
+                12 Rue de la Paix, 75002 Paris, France
+              </a>
             </li>
             <li className="flex gap-3">
               <Phone className="mt-0.5 size-4 shrink-0 text-gold" strokeWidth={1.5} />
-              <a href="tel:+33100000000" className="hover:text-gold">
-                +33 1 00 00 00 00
+              <a href="tel:+923122243045" className="hover:text-gold">
+                +92 312 2243045
               </a>
             </li>
             <li className="flex gap-3">
               <Mail className="mt-0.5 size-4 shrink-0 text-gold" strokeWidth={1.5} />
-              <a href="mailto:concierge@umperfume.example" className="hover:text-gold">
-                concierge@umperfume.example
+              <a href="mailto:um.perfume@gmail.com" className="hover:text-gold">
+                um.perfume@gmail.com
               </a>
             </li>
           </ul>
