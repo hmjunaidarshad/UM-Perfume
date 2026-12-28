@@ -298,6 +298,7 @@ import { Label } from "@/components/ui/label";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { submitOrder } from "@/lib/api";
 import { useShop, type CartLine } from "@/store/shop";
+import { sendOrderEmails } from "@/lib/email";
 
 export const Route = createFileRoute("/checkout")({
   head: () => ({
