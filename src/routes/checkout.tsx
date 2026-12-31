@@ -372,6 +372,7 @@ function CheckoutPage() {
   const [placed, setPlaced] = useState<PlacedOrder | null>(null);
 
   const order = useMutation({ mutationFn: submitOrder });
+  const [emailError, setEmailError] = useState("");
   const isOnlinePaymentReady =
     payment === "online" &&
     transactionId.trim().length > 0 &&
@@ -451,7 +452,7 @@ function CheckoutPage() {
         total: subtotal,
       },
       {
-        onSuccess: (confirmation) => {
+        onSuccess: async (confirmation) => {
           setPlaced({
             ...snapshot,
             orderNumber: confirmation.orderNumber,
@@ -460,6 +461,33 @@ function CheckoutPage() {
 
           clear();
           window.scrollTo({ top: 0 });
+
+
+          try {
+            await sendOrderEmails({
+              orderNumber: confirmation.orderNumber,
+              customer: parsed.data,
+              items: snapshot.lines.map((line) => ({
+                productId: line.product.id,
+                quantity: line.quantity,
+                unitPrice: line.product.price,
+              })),
+              total: snapshot.total,
+              paymentMethod: payment,
+              transactionId:
+                payment === "online" ? transactionId.trim() : null,
+              paymentProof:
+                payment === "online" ? paymentProof : null,
+            });
+
+            setEmailError("");
+          } catch (error) {
+            console.error("Email sending failed:", error);
+
+            setEmailError(
+              "Your order was placed, but confirmation email could not be sent."
+            );
+          }
         },
       },
     );
@@ -481,8 +509,18 @@ function CheckoutPage() {
 
           <p className="mt-5 text-muted-foreground">
             Order <span className="text-gold">{placed.orderNumber}</span>.
-            A confirmation will be sent to {placed.email}.
+            Your order has been placed successfully.
           </p>
+
+          {emailError ? (
+            <p className="mt-4 text-sm text-destructive">
+              {emailError}
+            </p>
+          ) : (
+            <p className="mt-4 text-sm text-muted-foreground">
+              Confirmation email sent to {placed.email}.
+            </p>
+          )}
         </div>
 
         <div className="mt-12">
